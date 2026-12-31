@@ -1,0 +1,29 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+db.sqlite3
+*.sqlite3
+.env
+.env.*
+!.env.example
+staticfiles/
+media/
+
+# Node / Vite
+node_modules/
+dist/
+.npm/
+
+# Java / Maven
+target/
+*.class
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
